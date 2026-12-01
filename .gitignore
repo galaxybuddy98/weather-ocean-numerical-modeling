@@ -1,0 +1,53 @@
+# Downloaded source data and reproducible intermediate tables
+/data/raw/
+/data/processed/*
+!/data/processed/glorys12_evaluation.csv
+*.nc
+*.nc4
+*.cdf
+*.grib
+*.grib2
+*.grb
+*.grb2
+
+# Legacy flat output paths. Current scripts write to the dataset subdirectories.
+/outputs/*.png
+/outputs/evaluation_metrics.csv
+
+# Virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cartopy/
+cartopy_cache/
+*.egg-info/
+build/
+dist/
+
+# Local credentials and configuration
+.env
+.env.*
+.cdsapirc
+.netrc
+.dodsrc
+.copernicusmarine/
+.cmems/
+.aws/
+credentials.json
+secrets.json
+api_key.*
+api_keys.*
+*.key
+*.pem
+*.p12
+
+# Platform metadata
+.DS_Store
+Thumbs.db
